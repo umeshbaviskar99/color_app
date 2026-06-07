@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour Me</title>
+    <style>
+        *{
+            font-size: 50px;
+            text-align: center;
+        }
+        .btn{
+            width:20%;
+        }
+    </style>
+    <script>
+        function color(event)
+        {
+            event.preventDefault();
+            let action =document.activeElement.value;
+            if(action ==="Red")
+            {
+                document.body.style.backgroundColor="red";
+            }
+            else if(action ==="Green")
+            {
+                document.body.style.backgroundColor="green";
+            }
+            else if(action ==="Blue")
+            {
+                document.body.style.backgroundColor="blue";
+            }
+            else if(action ==="Yellow")
+            {
+                document.body.style.backgroundColor="yellow";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Color Me App</h1>
+    <form onsubmit="color(event)">
+        <input type="submit" value="Red"    class="btn"/>
+        <input type="submit" value="Green"  class="btn"/>
+        <input type="submit" value="Blue"   class="btn"/>
+        <input type="submit" value="Yellow" class="btn"/>
+    </form>
+    
+</body>
+</html>
